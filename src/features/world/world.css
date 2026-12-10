@@ -1,0 +1,114 @@
+﻿.world {
+  touch-action: pinch-zoom;
+  --wood-light: #cfa77d;
+  --wood-mid: #bb9069;
+  --wood-dark: #927252;
+  --wood-glow: #e2c39f;
+  --wood-outline: #554536;
+}
+
+.wood-line,
+.wood-outline {
+  stroke: var(--wood-outline);
+  stroke-width: var(--outline-width);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wood-line {
+  fill: none;
+  stroke-opacity: .42;
+}
+
+.tree-motion {
+  animation: tree-sway 11s ease-in-out infinite alternate;
+}
+
+.canopy-left { transform-origin: 150px 100px; }
+.canopy-right {
+  transform-origin: 1840px 90px;
+  animation-duration: 15s;
+  animation-delay: -6s;
+}
+.branch-left {
+  transform-origin: 166px 425px;
+  animation-duration: 17s;
+  animation-delay: -4s;
+}
+.branch-right {
+  transform-origin: 1817px 399px;
+  animation-duration: 19s;
+  animation-delay: -2s;
+}
+
+.canopy-leaf {
+  transform-box: fill-box;
+  transform-origin: center left;
+  animation: tree-sway 8s ease-in-out -3s infinite alternate-reverse;
+}
+
+@keyframes tree-sway {
+  from { transform: rotate(-1.2deg); }
+  to { transform: rotate(1.2deg); }
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .tree-frame-left { transform: matrix(.72, 0, 0, .86, 515, 0); }
+  .tree-frame-right { transform: matrix(.72, 0, 0, .89, 154, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tree-motion, .canopy-leaf { animation: none; }
+}
+.world [data-culled] {
+  visibility: hidden;
+}
+
+.scene-navigation {
+  position: fixed;
+  z-index: 2;
+  inset-inline: 0;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.scene-navigation button {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.scene-navigation button span {
+  box-sizing: border-box;
+  width: 17px;
+  height: 17px;
+  border: 2px solid #f9f4e9;
+  border-radius: 50%;
+  background: #fff9ed;
+  box-shadow: inset 0 0 0 3px #32536b, 0 0 0 1px #263441;
+}
+
+.scene-navigation button[aria-current] span {
+  width: 22px;
+  height: 22px;
+  box-shadow: 0 0 0 1.5px #263441;
+}
+
+.scene-navigation button:hover span {
+  background: #fff;
+}
+
+.scene-navigation button:focus-visible {
+  outline: 2px solid #fff9ed;
+  box-shadow: 0 0 0 2px #263441;
+}

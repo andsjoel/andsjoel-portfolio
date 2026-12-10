@@ -1,0 +1,60 @@
+﻿[data-layer="threshold"] {
+  --chalet-wall: #f3ebdd;
+  --chalet-timber: #b98d67;
+  --chalet-timber-deep: #7e6046;
+  --chalet-ink: #4e4338;
+  --chalet-floor: #d7b797;
+  --chalet-board: #dfc3a6;
+  --chalet-ceramic: #b8785e;
+  --chalet-ceramic-deep: #8f5c49;
+  --chalet-contact: #c19d7d;
+  --chalet-reveal-light: #e6cdb1;
+  --chalet-reveal-shadow: #a78565;
+  --chalet-sill: #b29a80;
+}
+
+.chalet-outline,
+.chalet-floor-line {
+  stroke: var(--chalet-ink);
+  stroke-width: var(--outline-width);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.chalet-floor-line { stroke-opacity: .24; }
+
+.chalet-plant-leaves {
+  transform-origin: 1681px 896px;
+  animation: chalet-sway 10s ease-in-out -3s infinite alternate;
+}
+
+.glass-glint {
+  animation: glass-drift 14s ease-in-out -4s infinite alternate;
+}
+
+.glass-glint-offset {
+  animation-duration: 18s;
+  animation-delay: -9s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes chalet-sway {
+  from { transform: rotate(-.65deg); }
+  to { transform: rotate(.65deg); }
+}
+
+@keyframes glass-drift {
+  from { transform: translateX(-34px); opacity: .34; }
+  to { transform: translateX(52px); opacity: .72; }
+}
+
+@media (max-aspect-ratio: 3/4) {
+  .chalet-plant { transform: translateX(-266px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chalet-plant-leaves,
+  .glass-glint { animation: none; }
+
+  .glass-glint { opacity: .5; }
+}

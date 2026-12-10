@@ -1,0 +1,106 @@
+﻿.landscape {
+  --cream: #f2ede1;
+  --cloud-distant: #e0e8df;
+  --ink: #252822;
+  --sky: #91cad5;
+  --sea: #558fc4;
+  --sea-light: #76a8cd;
+  --sea-deep: #36739d;
+  --sea-low: #2f648c;
+  --sun: #f2c653;
+  --sun-glint: #f0d595;
+  --sand: #e9c58a;
+  --green: #648f76;
+  --green-deep: #345e50;
+  --green-pale: #a2bba4;
+  --green-leaf: #779b83;
+  --outline-width: 1.4;
+
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--sky);
+}
+
+.landscape-outline {
+  stroke: var(--ink);
+  stroke-width: var(--outline-width);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.landscape-layer {
+  transform: translate(
+    calc(var(--frame-x, 0px) + var(--pointer-x, 0px) * var(--depth)),
+    calc(var(--pointer-y, 0px) * var(--depth))
+  );
+}
+
+.clouds-distant { animation: drift 73s ease-in-out -18s infinite alternate; }
+.clouds-near { animation: drift 57s ease-in-out -8s infinite alternate-reverse; }
+.bird { animation: flight var(--flight-time) ease-in-out var(--flight-delay) infinite alternate; }
+
+.water-shallows { animation: swell 25s ease-in-out -7s infinite alternate; }
+.water-deep { animation: swell 31s ease-in-out -15s infinite alternate-reverse; }
+.water-low { animation: swell 39s ease-in-out -11s infinite alternate; }
+.waves { animation: ripple 16s ease-in-out -4s infinite alternate; }
+.ripples { animation: ripple 23s ease-in-out -12s infinite alternate-reverse; }
+
+.sunlight {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: shimmer 12s ease-in-out -3s infinite alternate;
+}
+
+.foliage {
+  animation: sway 9s ease-in-out -2s infinite alternate;
+}
+
+.foliage-secondary {
+  animation-duration: 12s;
+  animation-delay: -8s;
+}
+
+@keyframes drift {
+  from { transform: translateX(-24px); }
+  to { transform: translateX(26px); }
+}
+
+@keyframes flight {
+  0% { transform: translate(-23px, 5px); }
+  56% { transform: translate(5px, -5px); }
+  100% { transform: translate(29px, -2px); }
+}
+
+@keyframes shimmer {
+  from { transform: translateX(-5px) scaleX(.96); }
+  to { transform: translateX(7px) scaleX(1.04); }
+}
+
+@keyframes swell {
+  from { transform: translateX(-12px); }
+  to { transform: translateX(16px); }
+}
+
+@keyframes ripple {
+  from { transform: translate(-8px, 1px); }
+  to { transform: translate(9px, -2px); }
+}
+
+@keyframes sway {
+  from { transform: rotate(-1.5deg); }
+  to { transform: rotate(2deg); }
+}
+
+@media (max-aspect-ratio: 3/4) {
+  .landscape [data-layer="nearClouds"] { --frame-x: -65px; }
+  .landscape [data-layer="nearMountains"] { --frame-x: -120px; }
+  .landscape [data-layer="foreground"] { --frame-x: -62px; }
+  .landscape [data-layer="birds"] { --frame-x: -18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landscape * {
+    animation: none;
+  }
+}

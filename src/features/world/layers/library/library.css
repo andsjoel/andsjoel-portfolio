@@ -1,0 +1,54 @@
+﻿[data-layer="library"] {
+  --library-wall: #e7decf;
+  --library-trim: #f5f0e6;
+  --shelf-wood: #ad7b52;
+  --shelf-edge: #d3aa7b;
+  --shelf-back: #c79b70;
+  --shelf-shadow: #906743;
+  --shelf-cabinet: #bf9269;
+  --library-ink: #4a4036;
+  --library-reveal: #bda88e;
+  --library-floor: #b98457;
+  --library-floor-light: #c59266;
+  --library-floor-shadow: #a9764f;
+  --chair-main: #2f6e73;
+  --chair-back: #295b60;
+  --chair-seat: #448186;
+  --library-mustard: #d9a441;
+  --book-sage: #6f8c78;
+  --book-ink: #526d76;
+  --book-ochre: #c79a58;
+  --book-ochre-dark: #8d642e;
+  --book-clay: #a96855;
+  --book-lilac: #9b8d9f;
+  --book-paper: #efe3cd;
+}
+
+.library-line,
+.library-floor-line,
+.library-book-edge {
+  stroke: var(--library-ink);
+  stroke-width: var(--outline-width);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.library-floor-line { stroke-opacity: .32; }
+.library-book-edge { stroke-width: .75; stroke-opacity: .55; }
+
+@media (max-aspect-ratio: 3/4) {
+  .library-architecture { transform: matrix(.46, 0, 0, 1, 518.4, 0); }
+  .library-seating { transform: matrix(.69, 0, 0, .88, 460, 123); }
+  .library-floor-books { transform: translateX(-374px); }
+}
+
+.hybrid-demo-label {
+  display: block;
+  transform: translate(-60%, -100%);
+  white-space: nowrap;
+  padding: 4px 7px;
+  border-radius: 4px;
+  color: #f2ede1;
+  background: #252822;
+  font: 12px/1.35 system-ui, sans-serif;
+}

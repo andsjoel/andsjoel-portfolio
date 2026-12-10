@@ -1,0 +1,324 @@
+{
+  "desktop": {
+    "initial": {
+      "nodes": 657,
+      "totalDOM": 667,
+      "layers": {
+        "destination": {
+          "nodes": 88,
+          "paths": 47,
+          "bytes": 4966,
+          "commands": 324,
+          "animations": 15
+        },
+        "approach": {
+          "nodes": 156,
+          "paths": 111,
+          "bytes": 7495,
+          "commands": 552,
+          "animations": 8
+        },
+        "threshold": {
+          "nodes": 131,
+          "paths": 72,
+          "bytes": 3167,
+          "commands": 321,
+          "animations": 5
+        },
+        "library": {
+          "nodes": 279,
+          "paths": 145,
+          "bytes": 4099,
+          "commands": 618,
+          "animations": 0
+        }
+      },
+      "paths": 375,
+      "bytes": 19624,
+      "duplicatePaths": 32,
+      "duplicateBytes": 1276,
+      "maxPath": 280,
+      "defs": 6,
+      "clips": 6,
+      "masks": 0,
+      "filters": 0,
+      "react": 106
+    },
+    "nav": {
+      "frames": 249,
+      "fps": 55.72838566728587,
+      "avg": 17.94417670682731,
+      "p95": 34.69999999999993,
+      "over20": 105,
+      "commits": 263,
+      "reactWork": 22969,
+      "points": [
+        {
+          "middle": [
+            0.86019,
+            0.79,
+            0.7
+          ],
+          "end": [
+            1,
+            0.79,
+            0.7
+          ],
+          "animations": 28
+        },
+        {
+          "middle": [
+            1,
+            0.84897,
+            0.7
+          ],
+          "end": [
+            1,
+            1,
+            0.7
+          ],
+          "animations": 23
+        },
+        {
+          "middle": [
+            1,
+            1,
+            0.78234
+          ],
+          "end": [
+            1,
+            1,
+            1
+          ],
+          "animations": 15
+        },
+        {
+          "middle": [
+            1,
+            1,
+            0.91257
+          ],
+          "end": [
+            1,
+            1,
+            0.7
+          ],
+          "animations": 23
+        },
+        {
+          "middle": [
+            1,
+            0.94275,
+            0.7
+          ],
+          "end": [
+            1,
+            0.79,
+            0.7
+          ],
+          "animations": 28
+        },
+        {
+          "middle": [
+            0.96378,
+            0.79,
+            0.7
+          ],
+          "end": [
+            0.86,
+            0.79,
+            0.7
+          ],
+          "animations": 28
+        },
+        {
+          "middle": [
+            0.9007,
+            0.79,
+            0.7
+          ],
+          "end": [
+            1,
+            1,
+            0.7
+          ],
+          "animations": 23
+        }
+      ]
+    },
+    "mainMS": {
+      "TaskDuration": 1463.57,
+      "ScriptDuration": 285.14,
+      "LayoutDuration": 63.3,
+      "RecalcStyleDuration": 471.46
+    }
+  },
+  "mobileCPU4x": {
+    "initial": {
+      "nodes": 657,
+      "totalDOM": 667,
+      "layers": {
+        "destination": {
+          "nodes": 88,
+          "paths": 47,
+          "bytes": 4966,
+          "commands": 324,
+          "animations": 15
+        },
+        "approach": {
+          "nodes": 156,
+          "paths": 111,
+          "bytes": 7495,
+          "commands": 552,
+          "animations": 8
+        },
+        "threshold": {
+          "nodes": 131,
+          "paths": 72,
+          "bytes": 3167,
+          "commands": 321,
+          "animations": 5
+        },
+        "library": {
+          "nodes": 279,
+          "paths": 145,
+          "bytes": 4099,
+          "commands": 618,
+          "animations": 0
+        }
+      },
+      "paths": 375,
+      "bytes": 19624,
+      "duplicatePaths": 32,
+      "duplicateBytes": 1276,
+      "maxPath": 280,
+      "defs": 6,
+      "clips": 6,
+      "masks": 0,
+      "filters": 0,
+      "react": 106
+    },
+    "nav": {
+      "frames": 212,
+      "fps": 46.59443064682739,
+      "avg": 21.461792452830196,
+      "p95": 27.800000000000182,
+      "over20": 167,
+      "commits": 227,
+      "reactWork": 19935,
+      "points": [
+        {
+          "middle": [
+            0.90154,
+            0.79,
+            0.7
+          ],
+          "end": [
+            1,
+            0.79,
+            0.7
+          ],
+          "animations": 28
+        },
+        {
+          "middle": [
+            1,
+            0.84991,
+            0.7
+          ],
+          "end": [
+            1,
+            1,
+            0.7
+          ],
+          "animations": 23
+        },
+        {
+          "middle": [
+            1,
+            1,
+            0.78206
+          ],
+          "end": [
+            1,
+            1,
+            1
+          ],
+          "animations": 15
+        },
+        {
+          "middle": [
+            1,
+            1,
+            0.91307
+          ],
+          "end": [
+            1,
+            1,
+            0.7
+          ],
+          "animations": 23
+        },
+        {
+          "middle": [
+            1,
+            0.94845,
+            0.7
+          ],
+          "end": [
+            1,
+            0.79,
+            0.7
+          ],
+          "animations": 28
+        },
+        {
+          "middle": [
+            0.95983,
+            0.79,
+            0.7
+          ],
+          "end": [
+            0.86,
+            0.79,
+            0.7
+          ],
+          "animations": 28
+        },
+        {
+          "middle": [
+            0.89574,
+            0.79,
+            0.7
+          ],
+          "end": [
+            1,
+            1,
+            0.7
+          ],
+          "animations": 23
+        }
+      ]
+    },
+    "mainMS": {
+      "TaskDuration": 5391.23,
+      "ScriptDuration": 1089.5,
+      "LayoutDuration": 218.85,
+      "RecalcStyleDuration": 1863.82
+    }
+  },
+  "visual": {
+    "desktop": [
+      "5b88b7a902709150e17150af4fe1529e6bb62d5d1597afd3158ebafaf2868abd",
+      "f258e6781edac53d42650a6f4b57194a482872a50d06b7d1d19fffa0ec782406",
+      "df7b0f819deb96454dffa3f0810f895218d7ca0ba745a2e591f0b06fdaf5e132",
+      "72ea2c55dcb72c6c060921a60d635bf576b9fc58cfa38955d72e871d77139c2a"
+    ],
+    "mobile": [
+      "a2b099405fadfcef62055357e560058c194ffc113ebcb673b435ec4e756751df",
+      "3e7a0bc0349f7f024b116b3ec6285282914fb66d87d6a289fc302be6fd040d32",
+      "d11d2c80b8585791bda501f9daa7e315b6da28c80039817e27e518c586ce3143",
+      "6d4d2623f0dd0a3dd98793bc9009cab3a9cc9c8ae911dd0502d09435582f0a8c"
+    ]
+  }
+}
